@@ -261,6 +261,10 @@
             public const string MENSAJE_ACH_LLAVE_CIFRADO_INVALIDA = "La llave de cifrado ACH no tiene un tamaño válido para AES-256.";
             public const string MENSAJE_ACH_IV_CIFRADO_INVALIDO = "El IV de cifrado ACH no tiene un tamaño válido.";
         }
+        public static class Pagos
+        {
+            public const string MENSAJE_PAGO_NO_EXISTE_ID = "No existe un pago con el identificador indicado.";
+        }
         public static class ConfiguracionesAch
         {
             public const string MENSAJE_CONFIGURACIONACH_NO_EXISTE = "No existe una configuración ACH para la empresa y el código indicados.";

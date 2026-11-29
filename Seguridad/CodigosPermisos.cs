@@ -167,6 +167,11 @@ namespace Utilidades.Seguridad
             public const string CONSULTAR = "CONFIGURACIONACH.CONSULTAR";
             public const string LISTAR = "CONFIGURACIONACH.LISTAR";
         }
+        public static class Pagos
+        {
+            public const string CONSULTAR = "PAGOS.CONSULTAR";
+            public const string LISTAR = "PAGOS.LISTAR";
+        }
         #endregion
     }
 }

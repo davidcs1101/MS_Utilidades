@@ -15,5 +15,7 @@
 
         public const string RECEPCIONPAGOWOMPI = "RECEPCIONPAGOWOMPI";
         public const string CONSULTAPAGOACH = "CONSULTAPAGOACH";
+
+        public const string PAGOCREADO = "PAGOCREADO";
     }
 }
