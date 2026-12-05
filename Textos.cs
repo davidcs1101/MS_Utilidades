@@ -33,6 +33,7 @@
                 => $"El usuario no tiene permiso para acceder al recurso solicitado. grupo: {codigoGrupo} - permiso: {codigoPermiso}";
 
             public const string MENSAJE_VALOR_EN_CENTAVOS_NEGATIVO = "El valor no puede ser negativo.";
+            public const string MENSAJE_URL_WEBHOOK_INVALIDA = "La URL del webhook debe ser una URL absoluta http o https y no puede incluir usuario ni contraseña.";
         }
 
 
