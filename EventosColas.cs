@@ -17,5 +17,6 @@
         public const string CONSULTAPAGOACH = "CONSULTAPAGOACH";
 
         public const string PAGOCREADO = "PAGOCREADO";
+        public const string PAGOACTUALIZADO = "PAGOACTUALIZADO";
     }
 }
