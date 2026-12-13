@@ -18,5 +18,6 @@
 
         public const string PAGOCREADO = "PAGOCREADO";
         public const string PAGOACTUALIZADO = "PAGOACTUALIZADO";
+        public const string PAGOWEBHOOK = "PAGOWEBHOOK";
     }
 }
