@@ -304,5 +304,22 @@
                 => $"El estado de transacción ACH '{estado}' no está soportado.";
         }
         #endregion
+
+        #region Webhooks
+        public static class Webhooks
+        {
+            public const string MENSAJE_WEBHOOK_SIN_SECRETO = "No se puede enviar el webhook sin un secreto de firma.";
+            public const string MENSAJE_WEBHOOK_SIN_CONFIGURACION = "El webhook no tiene una configuración asociada para obtener el secreto de firma.";
+            public const string MENSAJE_WEBHOOK_CONFIGURACION_NO_EXISTE = "No existe la configuración asociada al webhook.";
+            public const string MENSAJE_WEBHOOK_CONFIGURACION_SIN_SECRETO = "La configuración no tiene un secreto de firma de webhook. Genere uno con la opción de rotar secreto de webhook antes de usar una URL de webhook.";
+            public const string MENSAJE_WEBHOOK_URL_NO_PERMITIDA = "La URL del webhook debe usar https.";
+            public const string MENSAJE_WEBHOOK_SECRETO_GENERADO = "El secreto de firma del webhook se generó correctamente. Guárdelo ahora: no se volverá a mostrar y el anterior deja de ser válido.";
+            public static string MENSAJE_WEBHOOK_ERROR_ENTREGA(int codigoEstado, string? detalle)
+                => $"El destino del webhook respondió con código {codigoEstado}. Detalle: {detalle}";
+            public const string MENSAJE_COLAWEBHOOK_NO_EXISTE_ID = "El registro de la cola de webhooks no existe.";
+            public const string MENSAJE_COLAWEBHOOK_YA_PROCESADA = "El registro de la cola de webhooks ya fue tomado por otro proceso";
+            public const string MENSAJE_COLAWEBHOOK_ERROR_PROCESO = "Error al procesar el registro de la cola de webhooks";
+        }
+        #endregion
     }
 }
